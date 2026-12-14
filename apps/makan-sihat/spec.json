@@ -1,0 +1,46 @@
+{
+	"kind": "spec",
+	"version": 1,
+	"appName": "MakanSihat",
+	"appSlug": "makan-sihat",
+	"audience": "Malaysian adults aged 40-60 with high blood pressure, diabetes or high cholesterol, on their phone. Signed in with email. English and Bahasa Melayu labels. Large text (body 18px), big buttons, Poppins font.",
+	"jobs": [
+		"Set up a health profile (name, age, conditions: high blood pressure, diabetes, high cholesterol, none / not sure)",
+		"Log what was eaten today: pick meal type, foods, portion (0.5, 1, 1.5, 2), and see the result",
+		"See today's meals and the result for each"
+	],
+	"theme": "modern",
+	"formFactor": "mobile",
+	"plannedPages": [
+		{
+			"name": "Home",
+			"url": "/",
+			"job": "Greeting, today's meals for the signed-in user with result colour per meal, big Add meal button. Disclaimer: MakanSihat is a guide, not a doctor; prototype uses sample food values.",
+			"icon": "House"
+		},
+		{
+			"name": "Profile",
+			"url": "/profile",
+			"job": "Health profile: name, age, tick boxes High blood pressure, Diabetes, High cholesterol, None / Not sure. Saves to the signed-in user's profile.",
+			"icon": "HeartPulse"
+		},
+		{
+			"name": "Add meal",
+			"url": "/add",
+			"job": "Choose meal type (Breakfast, Lunch, Dinner, Snack), then list of foods with name (EN / BM), portion and kcal; tap a food to pick it.",
+			"icon": "Plus"
+		},
+		{
+			"name": "Portion",
+			"url": "/portion",
+			"job": "Choose 0.5, 1, 1.5 or 2 portions for the chosen food. Compute share = Portion x Share (use ShareDiabetes if the user ticked Diabetes). Good if share <= 0.35, Eat less if share <= 0.5, otherwise Avoid.",
+			"icon": "Scale"
+		},
+		{
+			"name": "Result",
+			"url": "/result",
+			"job": "Meal result: Good (green #2E7D32), Eat less (amber), or Avoid (red). Button Add to today saves a row to the Meals table (user email, food, portion, meal type, date, result).",
+			"icon": "CircleCheck"
+		}
+	]
+}

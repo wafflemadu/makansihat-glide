@@ -1,0 +1,198 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* MakanSihat: the Figma design (file "MakanSihat UI", 360 x 800 frames).
+   Every size, colour, radius, gap and line height below is the Figma value.
+   In this file the strokes take layout space (measured: card text sits at
+   border + padding), so CSS padding is the Figma padding and the border adds to it. */
+
+:root {
+  --color-background: #f7faf7;
+  --color-surface: #ffffff;
+  --color-raised: #ffffff;
+  --color-sheet: #ffffff;
+  --color-border: #dde5dd;
+  --color-border-weak: #dde5dd;
+  --color-primary: #1b1b1b;
+  --color-secondary: #5f6b5f;
+  --radius-btn: 14px;
+  --radius-content: 0;
+  --content-inset: 0px;
+  --content-inset-top: 0px;
+  --shadow-content: none;
+  --shadow-sm-base: none;
+  --shadow-base: none;
+  --shadow-md-base: none;
+  --shadow-lg-base: none;
+  --shadow-xl-base: none;
+  --type-title: 22px;
+  --type-title-lh: 30px;
+
+  /* Figma colour styles */
+  --bg: #f7faf7;
+  --surface: #ffffff;
+  --text: #1b1b1b;
+  --muted: #5f6b5f;
+  --border: #dde5dd;
+  --primary: #2e7d32;
+  --primary-light: #e8f5e9;
+  --caution: #f9a825;
+  --caution-light: #fff4d6;
+  --caution-text: #7a4f00;
+  --avoid: #c62828;
+  --avoid-light: #fde7e7;
+  --neutral: #eef2ee;
+  --dark: #1f2a24;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Poppins", system-ui, sans-serif;
+  line-height: normal;
+}
+body, button, input, select, textarea { font-family: "Poppins", system-ui, sans-serif; }
+
+/* ---------- Text styles ---------- */
+.t-display { font-size: 32px; line-height: 40px; font-weight: 700; }
+.t-h2 { font-size: 22px; line-height: 30px; font-weight: 600; }
+.t-body { font-size: 18px; line-height: 26px; font-weight: 400; }
+.t-bodymed { font-size: 18px; line-height: 26px; font-weight: 500; }
+.t-bodystrong { font-size: 18px; line-height: 26px; font-weight: 600; }
+.t-label { font-size: 16px; line-height: 24px; font-weight: 500; }
+.t-small { font-size: 16px; line-height: 24px; font-weight: 400; }
+.t-caption { font-size: 14px; line-height: 20px; font-weight: 500; }
+.t-button { font-size: 18px; line-height: 24px; font-weight: 600; }
+.c-text { color: var(--text); }
+.c-muted { color: var(--muted); }
+.c-primary { color: var(--primary); }
+.c-white { color: #fff; }
+.c-caution { color: var(--caution-text); }
+.c-avoid { color: var(--avoid); }
+
+/* ---------- Screen frame ---------- */
+.g-app { min-height: 100dvh; background: var(--bg); display: flex; justify-content: center; }
+.g-frame { width: 100%; max-width: 440px; min-height: 100dvh; background: var(--bg); display: flex; flex-direction: column; padding-top: 24px; box-sizing: border-box; }
+.g-frame.g-hasnav { padding-bottom: 72px; }
+.g-topbar { height: 64px; display: flex; align-items: center; gap: 8px; padding: 0 16px; box-sizing: border-box; flex-shrink: 0; }
+.g-back { width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer; display: block; color: var(--text); }
+.g-back svg { display: block; }
+.g-content { flex: 1 0 auto; display: flex; flex-direction: column; align-items: stretch; padding: 8px 16px 24px; box-sizing: border-box; }
+.g-spacer { flex: 1 0 0; min-height: 0; }
+.gap-8 { gap: 8px; } .gap-10 { gap: 10px; } .gap-12 { gap: 12px; } .gap-14 { gap: 14px; } .gap-16 { gap: 16px; } .gap-20 { gap: 20px; }
+
+/* ---------- Bottom nav ---------- */
+.g-nav { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 440px; height: 72px; box-sizing: border-box; background: #fff; border-top: 1px solid var(--border); display: flex; align-items: center; z-index: 20; }
+.g-nav a { flex: 1 0 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; text-decoration: none; color: var(--muted); font-size: 14px; line-height: 20px; font-weight: 500; white-space: nowrap; }
+.g-nav a.active { color: var(--primary); font-size: 16px; line-height: 24px; }
+.g-nav svg { display: block; }
+
+/* ---------- Buttons ---------- */
+.g-btn { display: flex; align-items: center; justify-content: center; height: 56px; padding: 0 20px; border-radius: 14px; width: 100%; box-sizing: border-box; font-size: 18px; line-height: 24px; font-weight: 600; cursor: pointer; text-decoration: none; flex-shrink: 0; white-space: nowrap; }
+.g-btn-primary { background: var(--primary); color: #fff; border: 0; }
+.g-btn-secondary { background: #fff; color: var(--primary); border: 1.5px solid var(--primary); }
+.g-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* ---------- Chip ---------- */
+.g-chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+.g-chip { display: inline-flex; align-items: center; padding: 10px 18px; border-radius: 999px; font-size: 16px; line-height: 24px; font-weight: 500; white-space: nowrap; cursor: pointer; box-sizing: border-box; flex-shrink: 0; }
+.g-chip.on { background: var(--primary); color: #fff; border: 0; }
+.g-chip.off { background: #fff; color: var(--text); border: 1.5px solid var(--border); }
+
+/* ---------- Card ---------- */
+.g-card { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; box-sizing: border-box; overflow: hidden; }
+
+/* ---------- Food card ---------- */
+.g-food { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; display: flex; gap: 14px; align-items: center; width: 100%; box-sizing: border-box; text-align: left; cursor: pointer; text-decoration: none; color: inherit; }
+.g-avatar { width: 52px; height: 52px; border-radius: 26px; background: var(--primary-light); color: var(--primary); display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 30px; font-weight: 600; flex-shrink: 0; }
+.g-foodtext { flex: 1 0 0; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.g-foodtext p { margin: 0; word-break: break-word; }
+
+/* ---------- Progress bar ---------- */
+.g-bar { display: flex; flex-direction: column; gap: 8px; }
+.g-bar-row { display: flex; justify-content: space-between; font-size: 16px; line-height: 24px; white-space: nowrap; }
+.g-bar-track { height: 12px; border-radius: 6px; background: var(--border); overflow: hidden; position: relative; }
+.g-bar-fill { position: absolute; left: 0; top: 0; height: 12px; border-radius: 6px; }
+
+/* ---------- Notices ---------- */
+.g-disclaimer { background: var(--neutral); border-radius: 12px; padding: 12px 14px; display: flex; gap: 10px; align-items: center; }
+.g-demo { background: var(--caution-light); border-radius: 12px; padding: 10px 14px; display: flex; gap: 8px; align-items: center; }
+.g-disclaimer p, .g-demo p { margin: 0; flex: 1 0 0; min-width: 0; font-size: 16px; line-height: 24px; }
+.g-disclaimer svg, .g-demo svg { flex-shrink: 0; display: block; }
+
+/* ---------- Option row (health profile) ---------- */
+.g-option { display: flex; gap: 14px; align-items: center; height: 64px; padding: 0 16px; border-radius: 14px; box-sizing: border-box; width: 100%; cursor: pointer; text-align: left; font-size: 18px; line-height: 26px; font-weight: 500; color: var(--text); }
+.g-option { box-sizing: border-box; height: 64px; min-height: 64px; flex-shrink: 0; padding: 0 16px; }
+.g-option.on { background: var(--primary-light); border: 2px solid var(--primary); }
+.g-option.off { background: #fff; border: 1.5px solid var(--border); }
+.g-box { width: 28px; height: 28px; border-radius: 7px; flex-shrink: 0; box-sizing: border-box; display: flex; align-items: center; justify-content: center; }
+.g-option.on .g-box { background: var(--primary); }
+.g-option.off .g-box { border: 2px solid var(--muted); }
+
+/* ---------- Result badge ---------- */
+.g-badge { align-self: flex-start; display: inline-flex; gap: 8px; align-items: center; padding: 10px 20px 10px 14px; border-radius: 999px; font-size: 18px; line-height: 26px; font-weight: 600; white-space: nowrap; }
+.g-reason { display: flex; gap: 10px; align-items: flex-start; }
+.g-reason p { margin: 0; flex: 1 0 0; min-width: 0; font-size: 18px; line-height: 26px; }
+.g-reason svg { flex-shrink: 0; display: block; margin-top: 2px; }
+.g-tips { background: var(--primary-light); border-radius: 16px; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+.g-tips p { margin: 0; }
+
+/* ---------- Search ---------- */
+.g-search { background: #fff; border: 1.5px solid var(--border); border-radius: 12px; height: 56px; padding: 0 16px; display: flex; gap: 10px; align-items: center; box-sizing: border-box; }
+.g-search input { flex: 1 0 0; min-width: 0; border: 0; outline: 0; background: transparent; font-size: 18px; line-height: 26px; color: var(--text); padding: 0; }
+.g-search input::placeholder { color: var(--muted); opacity: 1; }
+.g-search svg { flex-shrink: 0; display: block; }
+.g-mic { border: 0; background: none; padding: 0; cursor: pointer; display: block; }
+
+/* ---------- Snap your meal ---------- */
+.g-snap { background: var(--primary); border-radius: 16px; height: 72px; padding: 0 18px; display: flex; gap: 12px; align-items: center; color: #fff; border: 0; cursor: pointer; width: 100%; box-sizing: border-box; text-align: left; }
+.g-snap span.lbl { flex: 1 0 0; font-size: 20px; line-height: 24px; font-weight: 500; }
+.g-tag { background: var(--caution-light); color: var(--caution-text); border-radius: 6px; padding: 2px 8px; font-size: 14px; line-height: 20px; font-weight: 500; }
+
+/* ---------- List rows (profile) ---------- */
+.g-rows { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 4px 16px; display: flex; flex-direction: column; }
+.g-row { display: flex; gap: 12px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--border); text-decoration: none; color: inherit; background: none; border-left: 0; border-right: 0; border-top: 0; width: 100%; text-align: left; cursor: pointer; }
+.g-row:last-child { border-bottom: 0; }
+.g-rowtext { flex: 1 0 0; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.g-rowtext p { margin: 0; }
+
+/* ---------- Reminders ---------- */
+.g-rem { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; display: flex; gap: 12px; align-items: center; }
+.g-remicon { width: 44px; height: 44px; border-radius: 12px; background: var(--primary-light); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.g-toggle { width: 52px; height: 32px; border: 0; padding: 0; background: none; cursor: pointer; flex-shrink: 0; display: block; }
+.g-toggle svg { display: block; }
+.g-field { background: #fff; border: 1.5px solid var(--border); border-radius: 12px; height: 56px; padding: 0 16px; font-size: 18px; line-height: 26px; color: var(--text); width: 100%; box-sizing: border-box; outline: 0; }
+
+/* ---------- Camera / scan ---------- */
+.g-camera { background: var(--dark); border-radius: 20px; height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; }
+.g-guide { width: 240px; height: 240px; border: 2px dashed #fff; border-radius: 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center; }
+.g-spin { animation: g-spin 1s linear infinite; display: block; }
+@keyframes g-spin { to { transform: rotate(360deg); } }
+
+/* ---------- Upload ---------- */
+.g-drop { background: var(--primary-light); border: 2px dashed var(--primary); border-radius: 16px; padding: 28px 20px; display: flex; flex-direction: column; gap: 10px; align-items: center; text-align: center; cursor: pointer; width: 100%; box-sizing: border-box; }
+.g-drop p { margin: 0; }
+.g-status { border-radius: 999px; padding: 4px 12px; font-size: 14px; line-height: 20px; font-weight: 500; white-space: nowrap; }
+
+/* ---------- Progress chart ---------- */
+.g-chart { position: relative; height: 196px; overflow: hidden; }
+.g-limit { position: absolute; left: 0; right: 0; height: 0; border-top: 1.5px dashed var(--muted); }
+.g-cols { position: absolute; inset: 0; display: flex; }
+.g-col { flex: 1 0 0; position: relative; }
+.g-colbar { position: absolute; bottom: 36px; left: 50%; width: 24px; margin-left: -12px; border-radius: 6px 6px 0 0; }
+.g-colday { position: absolute; top: 170px; left: 0; right: 0; text-align: center; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--muted); }
+.g-legend { display: flex; gap: 14px; align-items: center; }
+.g-legend span { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--muted); }
+.g-dot { width: 12px; height: 12px; border-radius: 6px; display: inline-block; }
+
+p { margin: 0; }
+
+/* Screens below 2x pixel density can't draw a 1.5 px line and round it down to 1 px,
+   which made chips 1 px smaller than Figma. There, use a 1 px line plus 0.5 px padding
+   so every box keeps its Figma size and text position. Phones (2x and 3x) draw 1.5 px. */
+@media (max-resolution: 1.99dppx) {
+  .g-chip.off { border-width: 1px; padding: 10.5px 18.5px; }
+  .g-option.off, .g-search, .g-field { border-width: 1px; padding-left: 16.5px; padding-right: 16.5px; }
+  .g-btn-secondary { border-width: 1px; }
+}
