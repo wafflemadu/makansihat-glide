@@ -16,7 +16,7 @@ INSERT INTO foods (id, name, name_bm, portion, portion_bm, grams, calories, sodi
 (14, 'Teh tarik', 'Teh tarik', '1 glass', '1 gelas', 250, 158, 53, 16.45, 1.65, 3.9, 19.7, 0.768, 0.768, '{}', 'Pulled milk tea with condensed milk', 'Teh susu tarik dengan susu pekat'),
 (15, 'Rose syrup drink', 'Air sirap', '1 glass', '1 gelas', 250, 120, 10, 30, 0, 0, 28.6, 0.638, 0.638, '{}', 'Rose syrup drink with sugar', 'Minuman sirap ros bergula'),
 (16, 'Plain tea (no sugar)', 'Teh O kosong', '1 glass', '1 gelas', 250, 2, 5, 0, 0, 0.6, 1.55, 0.001, 0.001, '{breakfast}', 'Plain tea with no sugar or milk', 'Teh tanpa gula dan susu'),
-(17, 'Fried chicken', 'Ayam goreng', '1 piece', '1 ketul', 154, 397, 248.1, 0, 0, 22.9, 4.1, 0.363, 0.363, '{}', 'Deep-fried chicken piece', 'Ketulan ayam goreng'),
+(17, 'Fried chicken', 'Ayam goreng', '1 piece', '1 ketul', 154, 397, 248.1, NULL, NULL, 22.9, 4.1, 0.363, 0.363, '{}', 'Deep-fried chicken piece', 'Ketulan ayam goreng'),
 (18, 'Tandoori chicken', 'Ayam tandoori', '1 piece', '1 ketul', 100, 114, 141, 0, 2.67, 8.9, 2.7, 0.141, 0.141, '{}', 'Chicken marinated in yoghurt and spices, baked', 'Ayam diperap yogurt dan rempah, dibakar'),
 (19, 'Chicken satay', 'Sate ayam', '5 sticks', '5 cucuk', 75, 183, 90, 0, 0, 4.6, 1.4, 0.096, 0.096, '{}', 'Grilled chicken skewers', 'Cucuk ayam bakar'),
 (20, 'Curry mee', 'Mee kari', '1 bowl', '1 mangkuk', 544, 934, 3259, 0, 0, 82, 49, 1.63, 1.63, '{}', 'Yellow noodles in coconut curry soup', 'Mi kuning dalam kuah kari santan'),

@@ -28,8 +28,8 @@ export interface Food {
   grams: number;
   calories: number;
   sodiumMg: number;
-  sugarG: number;
-  satFatG: number;
+  sugarG: number | null; // null = no data in the expert-review sources
+  satFatG: number | null;
   totalFatG: number;
   carbsG: number;
   share: number;

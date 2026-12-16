@@ -23,8 +23,9 @@ export default function PortionPage() {
   const rows: [string, string][] = [
     [t("calories"), `${Math.round(a.calories)} kcal`],
     [t("salt"), `${Math.round(a.sodium)} mg`],
-    [t("sugar"), `${Math.round(a.sugar)} g`],
+    [t("sugar"), food.sugarG == null ? t("noData") : `${Math.round(a.sugar)} g`],
     [t("fat"), `${Math.round(a.fat)} g`],
+    [t("satFat"), food.satFatG == null ? t("noData") : `${Math.round(a.satFat)} g`],
   ];
   const description = lang === "ms" ? food.descriptionBm ?? food.description : food.description;
 

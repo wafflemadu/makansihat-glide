@@ -93,6 +93,7 @@ const S = {
   sugar: ["Sugar", "Gula"],
   fat: ["Fat", "Lemak"],
   carbs: ["Carbohydrate", "Karbohidrat"],
+  calNote: ["General guide for adults. Your doctor or dietitian may set a different target for you.", "Panduan umum untuk orang dewasa. Doktor atau pakar diet anda mungkin menetapkan sasaran berbeza."],
   saltNote: ["2,000 mg sodium ≈ 1 teaspoon of salt", "2,000 mg natrium ≈ 1 sudu teh garam"],
   sugarNote: ["Total sugar, including natural sugar in fruit and milk", "Jumlah gula, termasuk gula semula jadi dalam buah dan susu"],
   carbsNote: ["Guide: 60–75 g per main meal, 15 g per snack. Rice, noodles, bread, kuih, fruit and milk all count. Don't skip carbs.", "Panduan: 60–75 g setiap hidangan utama, 15 g setiap snek. Nasi, mi, roti, kuih, buah dan susu semuanya dikira. Jangan tinggalkan karbohidrat."],
@@ -117,6 +118,8 @@ const S = {
   popular: ["Popular Malaysian foods", "Makanan Malaysia popular"],
   noMatch: ["No food found. Try another name.", "Makanan tidak dijumpai. Cuba nama lain."],
   howMuch: ["How much did you eat?", "Berapa banyak anda makan?"],
+  noData: ["No data", "Tiada data"],
+  satFat: ["Saturated fat", "Lemak tepu"],
   nutrition: ["Nutrition", "Nutrisi"],
   sourceNote: ["Calories and weight: MOH Bank Kalori. Salt, carbs, sugar and fat: Singapore Food Insights Database and Atlas of Food Exchanges & Portion Sizes (4th ed.), checked by Foodnatic Club, UPM.", "Kalori dan berat: Bank Kalori KKM. Garam, karbohidrat, gula dan lemak: Singapore Food Insights Database dan Atlas of Food Exchanges & Portion Sizes (edisi ke-4), disemak oleh Kelab Foodnatic, UPM."],
   checkMeal: ["Check this meal", "Semak makanan ini"],
@@ -433,8 +436,9 @@ type Nut = keyof typeof LIMITS;
 export const amounts = (f: Food, servings: number): Record<Nut, number> => ({
   calories: f.calories * servings,
   sodium: f.sodiumMg * servings,
-  sugar: f.sugarG * servings,
-  satFat: f.satFatG * servings,
+  // No data (null) counts as 0 in totals; the Portion screen shows "No data" instead.
+  sugar: (f.sugarG ?? 0) * servings,
+  satFat: (f.satFatG ?? 0) * servings,
   fat: f.totalFatG * servings,
   carbs: f.carbsG * servings,
 });
