@@ -18,14 +18,14 @@ INSERT INTO foods (id, name, name_bm, portion, portion_bm, grams, calories, sodi
 (16, 'Plain tea (no sugar)', 'Teh O kosong', '1 glass', '1 gelas', 250, 2, 5, 0, 0, 0.6, 1.55, 0.001, 0.001, '{breakfast}', 'Plain tea with no sugar or milk', 'Teh tanpa gula dan susu'),
 (17, 'Fried chicken', 'Ayam goreng', '1 piece', '1 ketul', 154, 397, 248.1, NULL, NULL, 22.9, 4.1, 0.363, 0.363, '{}', 'Deep-fried chicken piece', 'Ketulan ayam goreng'),
 (18, 'Tandoori chicken', 'Ayam tandoori', '1 piece', '1 ketul', 100, 114, 141, 0, 2.67, 8.9, 2.7, 0.141, 0.141, '{}', 'Chicken marinated in yoghurt and spices, baked', 'Ayam diperap yogurt dan rempah, dibakar'),
-(19, 'Chicken satay', 'Sate ayam', '5 sticks', '5 cucuk', 75, 183, 90, 0, 0, 4.6, 1.4, 0.096, 0.096, '{}', 'Grilled chicken skewers', 'Cucuk ayam bakar'),
-(20, 'Curry mee', 'Mee kari', '1 bowl', '1 mangkuk', 544, 934, 3259, 0, 0, 82, 49, 1.63, 1.63, '{}', 'Yellow noodles in coconut curry soup', 'Mi kuning dalam kuah kari santan'),
+(19, 'Chicken satay', 'Sate ayam', '5 sticks', '5 cucuk', 75, 183, 90, NULL, NULL, 4.6, 1.4, 0.096, 0.096, '{}', 'Grilled chicken skewers', 'Cucuk ayam bakar'),
+(20, 'Curry mee', 'Mee kari', '1 bowl', '1 mangkuk', 544, 934, 3259, NULL, NULL, 82, 49, 1.63, 1.63, '{}', 'Yellow noodles in coconut curry soup', 'Mi kuning dalam kuah kari santan'),
 (21, 'Nasi ayam penyet', 'Nasi ayam penyet', '1 plate', '1 pinggan', 360, 650, 1367, 4.21, 11.14, 31.59, 91.4, 0.684, 0.684, '{}', 'Rice with smashed fried chicken and sambal', 'Nasi dengan ayam goreng penyet dan sambal'),
-(22, 'Banana fritters', 'Pisang goreng', '3 pieces', '3 keping', 42, 125, 54.8, 0, 0, 2.9, 24.7, 0.066, 0.104, '{}', 'Battered and fried banana', 'Pisang bersalut tepung, digoreng'),
-(23, 'Fried spring roll', 'Popia goreng', '1 piece', '1 batang', 42, 111, 164.7, 0, 0, 5.2, 15, 0.083, 0.083, '{}', 'Fried spring roll with vegetable filling', 'Popia goreng berinti sayur'),
-(24, 'Fresh spring roll', 'Popia basah', '1 piece', '1 batang', 40, 64, 149.8, 0, 0, 2.7, 9.9, 0.075, 0.075, '{}', 'Soft spring roll, not fried', 'Popia lembut, tidak digoreng'),
-(25, 'Doughnut', 'Donat', '1 piece', '1 biji', 74, 266, 43.7, 0, 0, 7.7, 41.8, 0.14, 0.176, '{}', 'Fried sugared doughnut', 'Donat goreng bersalut gula'),
-(26, 'Apam balik', 'Apam balik', '1 piece', '1 keping', 229, 558, 217.7, 0, 0, 11.5, 100.3, 0.294, 0.421, '{}', 'Folded pancake with peanuts and sugar', 'Lempeng lipat berinti kacang dan gula'),
-(27, 'Kuih seri muka', 'Kuih seri muka', '1 piece', '1 keping', 99, 190, 111.6, 0, 0, 3.7, 34.9, 0.1, 0.147, '{}', 'Glutinous rice with pandan custard layer', 'Pulut berlapis kastard pandan'),
-(28, 'Lor mai kai', 'Lor mai kai', '1 plate', '1 pinggan', 233, 502, 1130, 0, 6.06, 17.59, 54.78, 0.565, 0.565, '{}', 'Steamed glutinous rice with chicken', 'Pulut kukus dengan ayam');
+(22, 'Banana fritters', 'Pisang goreng', '3 pieces', '3 keping', 42, 125, 54.8, NULL, NULL, 2.9, 24.7, 0.066, 0.104, '{}', 'Battered and fried banana', 'Pisang bersalut tepung, digoreng'),
+(23, 'Fried spring roll', 'Popia goreng', '1 piece', '1 batang', 42, 111, 164.7, NULL, NULL, 5.2, 15, 0.083, 0.083, '{}', 'Fried spring roll with vegetable filling', 'Popia goreng berinti sayur'),
+(24, 'Fresh spring roll', 'Popia basah', '1 piece', '1 batang', 40, 64, 149.8, NULL, NULL, 2.7, 9.9, 0.075, 0.075, '{}', 'Soft spring roll, not fried', 'Popia lembut, tidak digoreng'),
+(25, 'Doughnut', 'Donat', '1 piece', '1 biji', 74, 266, 43.7, NULL, NULL, 7.7, 41.8, 0.14, 0.176, '{}', 'Fried sugared doughnut', 'Donat goreng bersalut gula'),
+(26, 'Apam balik', 'Apam balik', '1 piece', '1 keping', 229, 558, 217.7, NULL, NULL, 11.5, 100.3, 0.294, 0.421, '{}', 'Folded pancake with peanuts and sugar', 'Lempeng lipat berinti kacang dan gula'),
+(27, 'Kuih seri muka', 'Kuih seri muka', '1 piece', '1 keping', 99, 190, 111.6, NULL, NULL, 3.7, 34.9, 0.1, 0.147, '{}', 'Glutinous rice with pandan custard layer', 'Pulut berlapis kastard pandan'),
+(28, 'Lor mai kai', 'Lor mai kai', '1 plate', '1 pinggan', 233, 502, 1130, NULL, 6.06, 17.59, 54.78, 0.565, 0.565, '{}', 'Steamed glutinous rice with chicken', 'Pulut kukus dengan ayam');
 SELECT setval('foods_id_seq', 28);
